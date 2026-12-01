@@ -1,15 +1,11 @@
-#9 - Qual o maior?
+def cadastro(n, e):
+    cadastro1 = {
+        "Nome": n,
+        "Email": e
+    }
+    print(f"{n}<{e}>")
 
-def Qual_Maior(a, b):
-    if a > b:
-        print(f"O maior número é {a}")
-    elif b > a:
-        print(f"O maior número é {b}")
-    else:
-        print("Os dois número são iguais")
+nome = str(input("Digite seu nome: "))
+email = str(input("Digite seu email: "))
 
-v1 = int(input("Digite o primeiro número: "))
-v2 = int(input("Digite o segundo número: "))
-
-Qual_Maior(v1, v2)
-
+cadastro(nome, email)
