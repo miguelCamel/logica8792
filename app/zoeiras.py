@@ -1,11 +1,10 @@
-def cadastro(n, e):
-    cadastro1 = {
-        "Nome": n,
-        "Email": e
-    }
-    print(f"{n}<{e}>")
+Usuario = {
+    "Nome": "Miguel",
+    "Email": "miguelreispaim2010@gmail.com"
+}
 
-nome = str(input("Digite seu nome: "))
-email = str(input("Digite seu email: "))
+def cadastro(u):
+    return u["Nome"]+ "<" + u["Email"] + ">"
 
-cadastro(nome, email)
+perfil = cadastro(Usuario)
+print(perfil)
