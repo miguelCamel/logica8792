@@ -2,10 +2,10 @@
 
 def impar_par(a):
    if a % 2 == 0:
-      print("Seu número é par!")
-   else: 
-     print("Seu número é impar!")
+      return "Seu número é par!"
+   return "Seu número é impar!"
         
 var = int(input("Digite um número:"))
 
-impar_par(var)
+mensagem = impar_par(var)
+print(mensagem)
